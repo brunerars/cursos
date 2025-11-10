@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TERMO - Jogo Ilimitado</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TERMO</h1>
+            <p class="subtitle">Jogo Ilimitado</p>
+        </header>
+
+        <div class="game-board" id="gameBoard">
+            <!-- Grade 6x5 será criada dinamicamente pelo JavaScript -->
+        </div>
+
+        <div class="keyboard" id="keyboard">
+            <!-- Teclado será criado dinamicamente pelo JavaScript -->
+        </div>
+
+        <div class="controls">
+            <button id="newGameBtn" class="btn-new-game">Novo Jogo</button>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
+
